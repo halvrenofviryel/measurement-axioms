@@ -1,3 +1,10 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Phionyx local engineering artifacts
+/engineering-results/
+/.engineering-venv/
+__pycache__/
+.pytest_cache/
+*.pyc

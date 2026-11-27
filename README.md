@@ -88,6 +88,7 @@ publication. It is a position paper, not part of this specification, and it
 changes no v1.0 requirement or conformance condition.
 
 [Access Is Not Yet Verifiability →](https://huggingface.co/blog/phionyx/access-is-not-yet-verifiability)
+Archived copy (v1): DOI [10.5281/zenodo.22754297](https://doi.org/10.5281/zenodo.22754297)
 
 ## Citing
 
